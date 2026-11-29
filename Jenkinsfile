@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        APP_HOST = '98.91.211.105'
+        APP_HOST = '172.31.20.137'
         APP_USER = 'ubuntu'
         APP_DIR = '/var/www/clouddesk'
     }
